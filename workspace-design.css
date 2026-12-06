@@ -1,0 +1,284 @@
+@charset "UTF-8";
+/* CircuLex 2.5 — the same paper, ink and interaction system on every research screen. */
+:root {
+  --paper: #f6f4ee; --ink: #232e29; --muted: #61665e; --line: #e2e0d7;
+  --green: #215b49; --deep: #173f36; --pale: #edf1e8;
+  --surface: #fffdf8; --control: #c7cabf; --radius: 8px;
+  --hover-shadow: 0 8px 24px rgba(31,49,39,.13), 0 2px 5px rgba(31,49,39,.04);
+}
+body { background: var(--paper); }
+.brand-mark { object-fit: contain; width: 38px; height: 38px; flex-basis: 38px; }
+.brand .brand-mark { width: 32px; height: 32px; flex-basis: 32px; }
+.brand .brand-wordmark strong { font-size: 21px; }
+.landing-brand .brand-wordmark strong { font-size: 25px; }
+.sidebar-body .home-nav { background: transparent; }
+.sidebar-body .home-nav:hover { background: #eeece4; }
+.sidebar .nav-caption { letter-spacing: 0; }
+.sidebar .version { font: inherit; font-size: 12px; }
+.sidebar .sidebar-rule { background: var(--line); }
+.sidebar .side-action { min-height: 40px; }
+.workspace-page .topbar { position: static; }
+.workspace-page .policy-header { padding: 0; }
+.workspace-page .policy-heading-row { display: grid; grid-template-columns: minmax(0,1fr) 176px; gap: 28px; align-items: start; }
+.workspace-page .title-line { align-items: center; flex-wrap: wrap; gap: 12px; }
+.workspace-page .title-line h1 { font-size: 28px; font-weight: 560; line-height: 1.45; letter-spacing: -.3px; overflow-wrap: anywhere; }
+.workspace-page .code-pill { font-family: inherit; font-size: 13px; letter-spacing: 0; padding: 3px 8px; background: #eeece4; color: var(--deep); border: 0; }
+.workspace-page .policy-description { font-size: 15px; line-height: 1.85; color: var(--muted); margin-top: 16px; max-width: 80ch; }
+.workspace-page .snapshot { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); text-align: left; }
+.workspace-page .snapshot > span, .workspace-page .snapshot small { display: block; font-family: inherit; font-size: 12px; color: var(--muted); }
+.workspace-page .snapshot strong { display: block; margin: 6px 0; font-size: 16px; font-weight: 510; color: var(--deep); font-variant-numeric: tabular-nums; }
+.workspace-page .policy-meta { align-items: center; margin: 20px 0 24px; gap: 12px 20px; flex-wrap: wrap; }
+.workspace-page .status-pill { padding: 4px 10px; font-size: 13px; background: #e9efe5; color: #294c38; line-height: 1.6; border-radius: 5px; }
+.workspace-page .status-pill.plan { color: #745620; background: #f2ead8; }
+.workspace-page .reference { font-size: 13px; font-family: inherit; color: var(--muted); overflow-wrap: anywhere; }
+.workspace-page .policy-meta > a { font-size: 13px; }
+.workspace-page .workspace-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; border-color: var(--line); padding-bottom: 0; }
+.workspace-page .workspace-nav nav { display: flex; flex-wrap: wrap; gap: 24px; }
+.workspace-page .workspace-nav button { font-size: 15px; font-weight: 460; padding: 16px 0; min-height: 48px; color: var(--muted); }
+.workspace-page .workspace-nav button.active { color: var(--deep); border-color: var(--green); }
+.workspace-page .record-count { font-family: inherit; font-size: 12px; color: var(--muted); padding-bottom: 8px; }
+.workspace-page .section-intro, .workspace-page .map-intro { padding: 28px 0 20px; gap: 16px; }
+.workspace-page .section-intro h2, .workspace-page .map-intro h2 { font-size: 22px; font-weight: 560; }
+.workspace-page .section-intro p, .workspace-page .map-intro p { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.workspace-page .panel, .workspace-page .document-card, .workspace-page .map-panel,
+.workspace-page .inspector, .workspace-page .evidence-card, .workspace-page .article-reader {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: none;
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+.workspace-page .panel { padding: 24px; min-width: 0; }
+.workspace-page .panel-caption, .workspace-page .step-caption { font-family: inherit; font-weight: 460; line-height: 1.6; font-size: 13px; color: var(--muted); letter-spacing: 0; }
+.workspace-page .overview-grid { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 20px; margin-top: 24px; }
+.workspace-page .overview-grid h2 { font-size: 21px; font-weight: 560; line-height: 1.5; margin: 12px 0 16px; }
+.workspace-page .overview-description { font-size: 15px; line-height: 1.85; color: var(--ink); }
+.workspace-page .overview-actions { margin-top: 20px; gap: 12px; flex-wrap: wrap; }
+.workspace-page .task-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.workspace-page .task-grid button { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 22px; text-align: left; box-shadow: none; transition: box-shadow .18s ease; }
+.workspace-page .task-grid strong { font-size: 16px; line-height: 1.6; color: var(--ink); }
+.workspace-page .task-grid span { font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 12px; }
+.workspace-page .button { font-size: 14px; padding: 9px 16px; min-height: 42px; border-radius: 6px; }
+.workspace-page .button.dark { background: var(--deep); color: white; }
+.workspace-page .text-button { font-size: 14px; line-height: 1.6; min-height: 36px; }
+.workspace-page .source-link { font-size: 13px; line-height: 1.7; padding: 8px 0; color: var(--green); gap: 9px; overflow-wrap: anywhere; }
+.workspace-page .source-link svg { flex: 0 0 16px; width: 16px; height: 16px; }
+.workspace-page .source-link span { min-width: 0; }
+.workspace-page .source-link:hover { background: #eeeee4; }
+.workspace-page .source-catalog { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.workspace-page .source-catalog article { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px; overflow-wrap: anywhere; }
+.workspace-page .source-catalog a { font-size: 14px; line-height: 1.7; }
+.workspace-page .source-catalog p { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.workspace-page .document-card { padding: 24px; }
+.workspace-page .document-card h3 { font-size: 20px; line-height: 1.55; font-weight: 560; }
+.workspace-page .document-card p { font-size: 14px; color: var(--muted); line-height: 1.8; }
+.workspace-page .document-kind { font-size: 12px; background: #eeece4; color: var(--deep); border-radius: 4px; }
+.workspace-page .document-actions { gap: 12px 24px; }
+.workspace-page .document-actions a { font-size: 14px; min-height: 40px; display: inline-flex; align-items: center; }
+.workspace-page .official-heading { font-size: 20px; margin: 32px 0 18px; }
+
+/* Text search and reading: the reading surface stays at a comfortable line length. */
+.workspace-page .article-scope { gap: 8px; margin-bottom: 16px; }
+.workspace-page .article-scope button { min-height: 40px; padding: 8px 16px; background: #eeece4; color: var(--ink); font-size: 14px; border-radius: 5px; }
+.workspace-page .article-scope button.active { background: var(--deep); color: white; }
+.workspace-page .article-search-box button { min-height: 40px; padding: 6px 10px; font-size: 14px; color: var(--green); }
+.workspace-page .search-coverage { color: var(--muted); font-size: 13px; margin: 4px 0 24px; }
+.workspace-page .search-coverage summary { cursor: pointer; padding: 8px 0; width: fit-content; }
+.workspace-page .search-coverage p { line-height: 1.8; margin: 8px 0; max-width: 80ch; }
+.workspace-page .article-result-heading { margin: 24px 0 16px; }
+.workspace-page .article-result-heading h3 { font-size: 17px; }
+.workspace-page .article-result-heading > span { font-size: 13px; color: var(--muted); }
+.workspace-page .article-reader { padding: 28px; margin: 24px 0; border-color: #9ba994; }
+.workspace-page .article-reader h2 { font-size: 26px; color: var(--deep); }
+.workspace-page .article-reader h3 { font: 460 23px/1.5 Georgia, "Times New Roman", serif; margin: 10px 0 20px; }
+.workspace-page .reader-top { font-size: 13px; line-height: 1.7; color: var(--muted); border-color: var(--line); }
+.workspace-page .reader-top button { min-height: 40px; }
+.workspace-page .legal-body { max-width: 78ch; margin: 24px auto 0; padding-right: 18px; max-height: 72vh; }
+.workspace-page .legal-body p { font-size: 17px; line-height: 1.9; color: var(--ink); margin-bottom: 20px; overflow-wrap: anywhere; }
+.workspace-page mark { background: #ece0b8; color: #302e1d; }
+
+/* The actual dossier timeline precedes the general decision-making explanation. */
+.workspace-page .process-tabs { gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.workspace-page .process-tabs button { min-height: 40px; padding: 8px 14px; font-size: 14px; background: #eeece4; color: var(--ink); border-color: transparent; border-radius: 5px; }
+.workspace-page .process-tabs button.active { background: var(--deep); color: white; }
+.workspace-page .process-layout { grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap: 20px; align-items: start; }
+.workspace-page .process-layout > aside { grid-column: 1; grid-row: 1; }
+.workspace-page .process-layout > article { grid-column: 2; grid-row: 1; }
+.workspace-page .process-layout h2 { font-size: 21px; }
+.workspace-page .mechanism-note, .workspace-page .step-detail p { font-size: 14px; line-height: 1.85; color: var(--ink); }
+.workspace-page .flow-diagram { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 20px 0; }
+.workspace-page .flow-step { display: grid; grid-template-columns: 24px minmax(0,1fr); gap: 4px 12px; min-height: 64px; padding: 12px; border: 1px solid var(--line); border-radius: 6px; background: transparent; text-align: left; }
+.workspace-page .flow-step:after { display: none; }
+.workspace-page .flow-step .step-n { grid-row: span 2; font-family: inherit; font-weight: 460; line-height: 1.8; font-size: 13px; background: transparent; color: var(--muted); margin: 0; padding: 0; }
+.workspace-page .flow-step strong { font-size: 14px; margin: 0; line-height: 1.6; }
+.workspace-page .flow-step small { font-size: 12px; color: var(--muted); margin: 0; max-width: none; text-align: left; }
+.workspace-page .flow-step.active { background: #edf1e8; border-color: #8ca58e; }
+.workspace-page .step-detail { padding: 20px 0 0; border-color: var(--line); }
+.workspace-page .step-detail h3 { font-size: 18px; }
+.workspace-page .actor-chip { font-size: 13px; min-height: 36px; border-radius: 5px; }
+.workspace-page .timeline-head { gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.workspace-page .timeline-head h3 { font-size: 21px; font-weight: 560; }
+.workspace-page .timeline-count { font-size: 12px; color: var(--muted); }
+.workspace-page .timeline-filters { gap: 8px; }
+.workspace-page .timeline-filters button { min-height: 36px; font-size: 13px; color: var(--muted); padding: 6px 10px; border-color: var(--line); }
+.workspace-page .timeline-filters button.active { background: #edf1e8; color: var(--deep); border-color: #94a58a; }
+.workspace-page .timeline { display: block; padding-left: 20px; border-color: #c5cebd; }
+.workspace-page .timeline-event { padding-bottom: 28px; }
+.workspace-page .timeline-event:before { left: -25px; background: #487c61; box-shadow: 0 0 0 4px var(--surface); }
+.workspace-page .timeline-event.plan:before { background: var(--surface); border-color: #98732f; }
+.workspace-page .timeline-event .date { font-size: 13px; font-family: inherit; font-variant-numeric: tabular-nums; color: var(--muted); margin-bottom: 8px; }
+.workspace-page .timeline-event h4 { font-size: 16px; line-height: 1.6; margin-top: 10px; }
+.workspace-page .timeline-event p { font-size: 14px; line-height: 1.85; color: var(--ink); margin-top: 8px; }
+.workspace-page .timeline-event .source-link { font-size: 13px; margin-top: 8px; }
+.workspace-page .evidence-tag { font-size: 12px; line-height: 1.6; color: #294c38; background: #e9efe5; border-radius: 4px; }
+.workspace-page .evidence-tag.plan { background: #f2ead8; color: #745620; }
+.workspace-page .evidence-tag.legacy { background: #eeece4; color: var(--muted); }
+.workspace-page .check-line, .workspace-page .process-explanation, .workspace-page .footnote { font-size: 12px; line-height: 1.8; color: var(--muted); }
+.workspace-page .procedure-warning { padding: 16px 20px; background: #f3ecda; border: 1px solid #dfcfaa; color: #705522; font-size: 14px; border-radius: 6px; margin: 0 0 20px; }
+
+/* Institution graph: colour means participation, and every node also has a text label. */
+.workspace-page .atlas-layout { display: grid; grid-template-columns: minmax(0,1fr) 310px; gap: 20px; align-items: start; }
+.workspace-page .map-panel { min-width: 0; overflow: hidden; }
+.workspace-page .map-toolbar { padding: 14px 16px; gap: 12px; background: var(--surface); border-color: var(--line); }
+.workspace-page .map-label { font-family: inherit; font-size: 13px; color: var(--ink); letter-spacing: 0; }
+.workspace-page .map-tools { gap: 6px; }
+.workspace-page .map-tools button { font-size: 13px; min-width: 36px; min-height: 36px; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 5px; }
+.workspace-page .map-viewport { background: #f6f5ef; background-image: none; height: 500px; overflow: auto; scrollbar-gutter: stable; }
+.workspace-page .map-node { padding: 10px 12px; min-height: 82px; background: var(--surface); border-radius: 7px; box-shadow: none; }
+.workspace-page .node-code { font-family: inherit; font-size: 11px; color: var(--muted); letter-spacing: 0; line-height: 1.4; }
+.workspace-page .map-node .node-name { font-size: 13px; line-height: 1.5; color: var(--ink); }
+.workspace-page .map-node small { font-size: 11px; color: #526050; line-height: 1.5; }
+.workspace-page .hierarchy-scene .map-node { min-height: 82px; padding: 10px 12px; }
+.workspace-page .map-node.selected { border-color: #367458; outline: 2px solid #367458; outline-offset: 2px; background: #e9efe3; }
+.workspace-page .hierarchy-scene .map-node.involved { background: #dfead7; border-color: #54835a; }
+.workspace-page .hierarchy-scene .map-node.involvement-planned { background: #f3e9ce; border-color: #a58643; }
+.workspace-page .hierarchy-scene .map-node.involvement-unknown { background: #efeee8; border-color: #d1d1c7; }
+.workspace-page .hierarchy-scene .map-node.selected { outline: 3px solid #21676b; outline-offset: 3px; }
+.workspace-page .policy-hub { background: #e7eddf; border-color: #97ac8e; box-shadow: none; border-radius: 8px; }
+.workspace-page .policy-hub .hub-label { font-size: 12px; color: var(--muted); letter-spacing: 0; }
+.workspace-page .policy-hub span:last-child { font-size: 12px; color: var(--deep); }
+.workspace-page .graph-heading, .workspace-page .map-corner-note { font-family: inherit; font-size: 12px; letter-spacing: 0; color: var(--muted); }
+.workspace-page .edge-label { font-size: 12px; fill: #54624e; }
+.workspace-page .map-legend { font-size: 12px; line-height: 1.7; gap: 10px 16px; padding: 16px; border-color: var(--line); color: var(--muted); }
+.workspace-page .map-legend .hint { display: inline; }
+.workspace-page .segmented { background: #eeece4; border-radius: 6px; padding: 3px; }
+.workspace-page .segmented button { min-height: 38px; font-size: 13px; padding: 7px 12px; color: var(--muted); }
+.workspace-page .segmented button.active { color: var(--deep); background: var(--surface); box-shadow: none; }
+.workspace-page .inspector { max-height: none; }
+.workspace-page .inspector-header { padding: 16px 20px; font-size: 13px; color: var(--muted); border-color: var(--line); background: var(--surface); }
+.workspace-page .selection-badge { font-size: 12px; color: var(--deep); }
+.workspace-page .inspector-body { display: block; padding: 20px; }
+.workspace-page .inspector h3 { font-size: 24px; color: var(--deep); }
+.workspace-page .org-emblem { display: none; }
+.workspace-page .org-english { font-size: 13px; color: var(--muted); line-height: 1.8; }
+.workspace-page .org-kind, .workspace-page .org-parent { font-size: 13px; color: var(--muted); }
+.workspace-page .org-description, .workspace-page .role-evidence { font-size: 14px; line-height: 1.85; color: var(--ink); }
+.workspace-page .inspector-section { border-color: var(--line); margin-top: 20px; padding-top: 20px; }
+.workspace-page .inspector-section h4 { font-family: inherit; letter-spacing: 0; color: var(--muted); font-size: 13px; }
+.workspace-page .role-title { font-size: 15px; line-height: 1.6; }
+.workspace-page .role-date { font-size: 12px; color: var(--muted); }
+.workspace-page .empty-note { font-size: 14px; line-height: 1.8; color: var(--muted); }
+.workspace-page .related-policies button { font-family: inherit; font-size: 13px; min-height: 36px; }
+.workspace-page .map-panel.expanded { position: fixed; z-index: 80; inset: 20px; }
+.workspace-page .map-panel.expanded .map-viewport { height: calc(100dvh - 160px); }
+.workspace-page .evidence-toolbar { flex-wrap: wrap; gap: 12px; }
+.workspace-page .evidence-search { background: var(--surface); border-color: var(--control); min-height: 44px; }
+.workspace-page .evidence-search input { font-size: 15px; }
+.workspace-page .evidence-toolbar select { background: var(--surface); border-color: var(--control); color: var(--ink); min-height: 44px; font-size: 14px; border-radius: 6px; }
+.workspace-page .evidence-card { grid-template-columns: minmax(0,1fr) 200px; padding: 24px; gap: 24px; }
+.workspace-page .evidence-card h3 { font-size: 18px; line-height: 1.6; }
+.workspace-page .evidence-card p { font-size: 15px; line-height: 1.85; color: var(--ink); }
+.workspace-page .evidence-card .card-metadata { font-size: 12px; color: var(--muted); line-height: 1.8; }
+.workspace-page .card-side { font-size: 13px; line-height: 1.8; color: var(--muted); border-color: var(--line); }
+.workspace-page .card-side button { font-size: 14px; min-height: 40px; }
+
+/* Help, source and export dialogs are part of the same reading environment. */
+dialog { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 28px; max-width: min(760px,calc(100vw - 32px)); max-height: 88dvh; }
+dialog::backdrop { background: rgba(22,37,29,.35); }
+.dialog-brand { font-size: 14px; color: var(--deep); font-weight: 560; }
+.modal-top { border-color: var(--line); }
+dialog h2 { font-size: 26px; line-height: 1.5; }
+dialog h3 { font-size: 18px; line-height: 1.6; }
+dialog p, dialog li, dialog td, dialog th { font-size: 15px; line-height: 1.8; color: var(--ink); }
+dialog .icon-button { min-width: 44px; min-height: 44px; }
+dialog .modal-grid { gap: 16px; }
+dialog .export-card { background: #f3f1e9; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+dialog .export-card strong { font-size: 16px; }
+dialog .export-card small { color: var(--muted); font-size: 13px; line-height: 1.8; }
+dialog .source-catalog article { padding: 18px 0; border-color: var(--line); }
+dialog .source-catalog a { font-size: 14px; overflow-wrap: anywhere; }
+dialog input, dialog textarea { font-size: 16px; }
+.toast { background: var(--deep); color: #fff; font-size: 14px; padding: 12px 20px; border-radius: 7px; max-width: calc(100vw - 40px); }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+@media (hover:hover) and (pointer:fine) {
+  .workspace-page .panel:hover, .workspace-page .document-card:hover,
+  .workspace-page .task-grid button:hover, .workspace-page .evidence-card:hover,
+  .workspace-page .map-node:hover, .workspace-page .source-catalog article:hover,
+  dialog .export-card:hover { box-shadow: var(--hover-shadow); }
+}
+@media (max-width: 1250px) {
+  .workspace-page .atlas-layout { grid-template-columns: minmax(0,1fr); }
+  .workspace-page .inspector-body { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 28px; }
+  .workspace-page .inspector-body > .inspector-section { border-top: 0; border-left: 1px solid var(--line); padding: 0 0 0 28px; margin: 0; }
+}
+@media (max-width: 1100px) {
+  .workspace-page .overview-grid { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .workspace-page .policy-heading-row { grid-template-columns: minmax(0,1fr) 160px; gap: 20px; }
+}
+@media (max-width: 740px) {
+  .workspace-page .topbar { height: auto; min-height: 52px; flex-wrap: wrap; gap: 10px; padding-block: 10px; }
+  .workspace-page .top-actions { margin-left: auto; }
+  .workspace-page .top-actions .button { padding: 8px 10px; min-height: 40px; font-size: 12px; }
+  .workspace-page .policy-heading-row { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .workspace-page .title-line h1 { font-size: 24px; line-height: 1.5; }
+  .workspace-page .snapshot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; padding: 12px 14px; }
+  .workspace-page .snapshot strong { margin: 0; }
+  .workspace-page .policy-description { font-size: 14px; margin-top: 12px; }
+  .workspace-page .policy-meta { gap: 10px; margin: 18px 0; }
+  .workspace-page .reference { font-size: 12px; }
+  .workspace-page .workspace-nav nav { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); width: 100%; gap: 0; }
+  .workspace-page .workspace-nav button { font-size: 13px; padding: 14px 2px; white-space: nowrap; }
+  .workspace-page .record-count { font-size: 12px; }
+  .workspace-page .section-intro, .workspace-page .map-intro { padding: 24px 0 18px; }
+  .workspace-page .overview-grid, .workspace-page .task-grid, .workspace-page .source-catalog { grid-template-columns: minmax(0,1fr); }
+  .workspace-page .panel, .workspace-page .document-card, .workspace-page .article-reader { padding: 20px; }
+  .workspace-page .task-grid button { padding: 20px; }
+  .workspace-page .task-grid span { margin-top: 6px; }
+  .workspace-page .button, .workspace-page .text-button, .workspace-page .source-link,
+  .workspace-page .article-scope button, .workspace-page .article-search-box button,
+  .workspace-page .reader-top button, .workspace-page .document-actions a,
+  .workspace-page .timeline-filters button, .workspace-page .process-tabs button,
+  .workspace-page .actor-chip, .workspace-page .related-policies button { min-height: 44px; }
+  .workspace-page .article-reader h3 { font-size: 21px; }
+  .workspace-page .legal-body { padding-right: 10px; max-height: 70vh; }
+  .workspace-page .legal-body p { font-size: 16px; line-height: 1.9; }
+  .workspace-page .process-layout { display: flex; flex-direction: column; gap: 20px; }
+  .workspace-page .process-layout > aside { order: 0; width: 100%; }
+  .workspace-page .process-layout > article { order: 1; width: 100%; }
+  .workspace-page .map-intro { flex-direction: column; }
+  .workspace-page .segmented { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+  .workspace-page .segmented button { min-height: 44px; font-size: 13px; padding: 8px; }
+  .workspace-page .map-toolbar { padding: 10px 12px; flex-wrap: wrap; }
+  .workspace-page .map-tools { margin-left: auto; }
+  .workspace-page .map-tools button { min-height: 44px; min-width: 40px; }
+  .workspace-page .map-label { font-size: 12px; }
+  .workspace-page .map-viewport { height: 390px; }
+  .workspace-page .inspector-body { display: block; padding: 20px; }
+  .workspace-page .inspector-body > .inspector-section { border-left: 0; border-top: 1px solid var(--line); padding: 20px 0 0; margin: 20px 0 0; }
+  .workspace-page .map-panel.expanded { inset: 8px; }
+  .workspace-page .map-panel.expanded .map-viewport { height: calc(100dvh - 200px); }
+  .workspace-page .evidence-card { grid-template-columns: minmax(0,1fr); gap: 18px; padding: 20px; }
+  .workspace-page .evidence-card .card-side { grid-column: 1; border-left: 0; border-top: 1px solid var(--line); padding: 16px 0 0; }
+  .workspace-page .evidence-toolbar select { flex: 1; }
+  dialog { padding: 20px; }
+  dialog .modal-grid { grid-template-columns: 1fr; }
+  dialog h2 { font-size: 23px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+  .map-node:hover { transform: none; }
+}
+@media print {
+  body { background: white; }
+  .workspace-page .sidebar-toggle, .workspace-page .landing-header { display: none !important; }
+  .workspace-page .process-layout { display: block; }
+  .workspace-page .process-layout > * { break-inside: avoid; }
+  .workspace-page .legal-body { max-height: none; overflow: visible; }
+}
