@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" fill="none">
+ <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#b7cbb8" opacity=".32"/></pattern></defs>
+ <rect width="480" height="250" fill="url(#dots)"/>
+ <g stroke="#83a095" opacity=".33"><path d="M9 208h460M52 20v194m182-194v194m175-194v194" stroke-dasharray="3 7"/></g>
+ <path d="M8 165h75c57 0 67-54 127-54h36c65 0 65-49 126-49h97" stroke="#debd79" stroke-width="2.5"/>
+ <g stroke-linejoin="round" stroke-linecap="round">
+   <g transform="translate(34 102)" stroke="#b4cbb7"><path d="m0 20 57-19 35 17-57 21z" fill="#244f43"/><path d="m1 26 34 17 55-20m-87 9 32 16 52-18"/><circle cx="40" cy="21" r="13" stroke="#efd59c" stroke-width="2.6"/><path d="m49 31 12 11" stroke="#efd59c" stroke-width="3"/></g>
+   <g transform="translate(174 59)" stroke="#b4cbb7"><path d="m4 46 48-20 51 15-50 22z" fill="#244f43"/><path d="m4 35 48-20 51 15-50 22z" fill="#244f43"/><path d="m4 22 48-20 51 15-50 22z" fill="#315d4e" stroke="#e3c58b"/><path d="m28 24 24-10m-16 13 24-10"/></g>
+   <g transform="translate(350 7)" stroke="#adc5b1"><path d="m0 26 56-21 48 22-57 25z" fill="#2b5548"/><path d="m3 33 44 21 53-23m-84-1 35-14m-24 18 34-13"/><path d="m55 28 3-11 24-13 6 4-23 17z" fill="#e5c68b" stroke="#e5c68b"/></g>
+ </g>
+ <g fill="#e5c88b"><circle cx="69" cy="165" r="4"/><circle cx="225" cy="111" r="4"/><circle cx="395" cy="62" r="4"/></g>
+ <g font-family="Georgia,serif" font-size="23" font-style="italic" fill="#d7e2d1"><text x="48" y="196">Seek</text><text x="203" y="154">Sort</text><text x="368" y="104">Study</text></g>
+</svg>

@@ -1,0 +1,89 @@
+/* White canvas with neutral surfaces for controls and secondary panels. */
+:root, body, body.catalog-page, body.workspace-page {
+  --canvas: #fff; --surface: #fcfcf9; --elevated: #f1f4ef; --floating: #fffefa;
+  --layer-0:var(--canvas); --layer-1:var(--surface); --layer-2:var(--elevated); --layer-3:var(--floating);
+  --paper:var(--canvas); --catalog-surface:var(--surface); --catalog-raised:var(--elevated);
+  --ink:#293b33; --muted:#526259; --line:#d4ddd4; --control-edge:#79897d;
+  --focus-color:#52765f; --focus-rings:0 0 0 2px var(--focus-color),0 0 0 5px rgb(109 153 120 / 19%);
+  --floating-shadow:0 4px 18px rgb(34 58 43 / 12%); --catalog-shadow:var(--floating-shadow);
+  --ui-radius:6px; --ui-icon-gap:.45em; --ui-icon-baseline:-.125em; --ui-pad:clamp(14px,2vw,21px);
+  --weight-body:400; --weight-action:500; --weight-section:600; --weight-title:650;
+  --motion-hover:120ms; --motion-focus:150ms; --motion-expand:200ms; --motion-success:140ms;
+  font-weight:var(--weight-body);
+  background: var(--layer-0) !important;
+}
+time,.atlas-value,#data-atlas,.result-number,.result-totals,.product-count,.cover-stats,
+.snapshot,.timeline .date,.threshold-summary,.matrix-scroll,.obligation-table,.record-count {
+  font-variant-numeric:tabular-nums;
+}
+:where(.card-summary,.policy-description,.role-evidence,.search-note,.org-mandate,.dialog-help,.ep-note) {
+  text-wrap:pretty;max-inline-size:78ch;
+}
+body :is(.sidebar,.topbar,footer,.landing-header) { background: var(--layer-0) !important; }
+body :is(.panel,.product-card,.policy-result,.article-card,.article-reader,.document-card,.snapshot,
+ .inspector,.map-panel,.map-node,.evidence-card,.task-grid button,.source-catalog article,.zero-results) {
+  background: var(--layer-1) !important;
+  box-shadow: none;
+}
+body :is(.home-search-box,.search-box,.evidence-search,.search-examples button,.product-tags button,
+ .flow-step,.export-card,.article-scope,.process-tabs,.map-toolbar,.map-legend,.inspector-header,
+ .segmented,.sidebar-toggle,.catalog-open,.map-tools button,.evidence-toolbar select,.manual-copy) {
+  background: var(--layer-2) !important;
+}
+body :is(dialog,.search-results:not(:empty),.toast) { background: var(--layer-3) !important; }
+body :is(.article-scope button.active,.process-tabs button.active,.domain-nav-item.active,
+ .policy-button.active,.flow-step.active,.segmented button.active) {
+  background: var(--layer-3) !important; color: var(--deep) !important;
+}
+body .workspace-nav button { border-color: transparent !important; }
+body .workspace-nav button.active { box-shadow: inset 0 -2px 0 rgba(33,91,73,.65); }
+body .timeline { border-left-color: rgba(33,91,73,.14); }
+body .map-viewport { background: var(--layer-0) !important; }
+body .map-node.selected { outline: none !important; box-shadow: 0 0 0 3px rgba(33,103,107,.28); }
+body .hierarchy-scene .map-node.involved { background: #e0eadc !important; }
+body .hierarchy-scene .map-node.involvement-planned { background: #f0e8d6 !important; }
+body .hierarchy-scene .map-node.involvement-unknown { background: var(--layer-1) !important; }
+body .policy-hub { background: #e4ebdf !important; box-shadow: none; }
+body .procedure-warning { background: var(--layer-2) !important; color: #765b2c; }
+/* Focus belongs to the field or its search group, never both. */
+body :where(input:not([type=checkbox],[type=radio],[type=file]),textarea,select),
+body :is(.home-search-box,.search-box,.evidence-search,.org-input,#global-search-form) {
+  transition:box-shadow var(--motion-focus) ease,border-color var(--motion-focus) ease;
+}
+body :is(input,textarea,select):focus-visible,body :is(button,a,summary):focus-visible,
+body :is(.home-search-box,.search-box,.evidence-search,.org-input,#global-search-form):focus-within {
+  outline:2px solid transparent!important;outline-offset:2px;box-shadow:var(--focus-rings)!important;
+}
+body :is(.home-search-box,.search-box,.evidence-search,.org-input,#global-search-form) input:focus-visible {
+  outline:0!important;box-shadow:none!important;
+}
+body :is(.button,.source-link,.back-link):has(>svg):not(:has(>svg:only-child))>svg {
+  vertical-align:var(--ui-icon-baseline);
+}
+body .toast{color:var(--ink);box-shadow:var(--floating-shadow)}
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.copy-feedback{position:relative}
+.copy-tick{display:inline-grid;place-items:center;width:1.2em;height:1.2em;vertical-align:var(--ui-icon-baseline);color:var(--deep);pointer-events:none}
+.copy-tick svg{width:1em;height:1em}
+.copy-feedback>svg{visibility:hidden}
+.copy-feedback:has(>svg)>.copy-tick{position:absolute;inset-inline-start:.5em;top:50%;transform:translateY(-50%)}
+.copy-feedback:not(:has(>svg))>.copy-tick{position:absolute;inset-inline-end:0;top:0;background:var(--floating);border-radius:50%;transform:translate(45%,-30%)}
+/* details stays open until the closing grid transition finishes. */
+.collapse-grid { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--motion-expand) cubic-bezier(.2,.7,.3,1); }
+.collapse-grid.is-open { grid-template-rows: 1fr; }
+.collapse-content { min-height: 0; overflow: hidden; }
+details summary { list-style: none; display: flex; align-items: center; gap: 8px; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: '›'; display: inline-block; transform: translateY(.125em); transition: transform var(--motion-expand) ease; font-size: 18px; }
+details[open]>summary::before { transform: translateY(.125em) rotate(90deg); }
+@media (hover:hover) and (pointer:fine) {
+  body :is(.product-card,.policy-result,.article-card,.document-card,.panel,.task-grid button,
+   .export-card,.evidence-card,.source-catalog article):hover {
+    background: var(--layer-2) !important; box-shadow:none;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  :root,body,body.catalog-page,body.workspace-page { --motion-hover:0ms;--motion-focus:0ms;--motion-expand:0ms;--motion-success:0ms; }
+  .collapse-grid,details summary::before { transition: none; }
+}
+

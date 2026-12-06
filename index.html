@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="面向研究者的欧盟循环经济政策图谱。交互探索政策参与机构、决策程序和官方证据。">
+  <meta name="theme-color" content="#173f36">
+  <title>CircuLex 循策</title>
+  <link rel="icon" href="./circulex-symbol.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="./styles.css?v=20261202-navigation">
+  <link rel="stylesheet" href="./catalog-design.css?v=20261204-brand-eu">
+  <link rel="stylesheet" href="./workspace-design.css?v=2.7-search-20261102">
+  <link rel="stylesheet" href="./micro-ui.css?v=20261205-white">
+  <script defer src="./motion-ui.js?v=20261205-precision2"></script>
+  <script defer src="./data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./research-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./product-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./legal-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./legal-translations.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./reader-structure-sources.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./bilingual-reader.js?v=1.0.0-9618594572be"></script>
+  <link rel="stylesheet" href="./bilingual-reader.css?v=20261205-structure">
+  <script defer src="./catalog-data.js?v=1.0.0-9618594572be"></script>
+
+  <script defer src="./policy-targets.js?v=1.0.0-9618594572be"></script>
+  <script defer src="requirements-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./fcm-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./fcm-provisions.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./supd-provisions.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./supd-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./search-dictionary.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./supd-search.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./search-associations.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./policy-translations.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./legal-review-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./wsr-update.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./official-annexes.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./library-review.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./overview-requirements.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./product-index.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./source-reviews.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./lexicon-passages.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./supplement-translations.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./annex-titles.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./lexicon.bundle.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./query-understanding.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./lexicon-search.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./reader-source-index.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./provision-supplements.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./strategy-source-structure.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./policy-content.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./legal-search.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./legal-history-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./policy-network-data.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./legal-history.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./policy-quality.js?v=ui-copy-20261109-r4"></script>
+  <script defer src="./eurostat-passport.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./policy-indicators.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./search-results.js?v=1.0.0-9618594572be"></script>
+  <link rel="stylesheet" href="./search-results.css?v=20261205-annex-titles">
+  <script defer src="./reading-state.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./editor.bundle.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./attachment-store.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./research-tools.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./workspace-store.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./workspace-backup.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./workspace-panels.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./workspace-daily.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./evidence-display.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./evidence-preview.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./atlas-observations.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./atlas-eu-fields.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./atlas-record-form.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./atlas-boundaries.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./atlas-timeline.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./atlas-card-drag.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./eu-data-atlas.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./quick-capture.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./workspace-finder.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./unified-library-search.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./workspace-finder-panel.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./research-workspace.js?v=1.0.0-9618594572be"></script>
+  <link rel="stylesheet" href="./research-workspace.css?v=20261206-material-finder">
+  <script defer src="./reader-highlights.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./provision-reader-ui.js?v=20261205-structure"></script>
+  <script defer src="./actor-data.js?v=1.0.0-9618594572be"></script>
+<script defer src="./actor-contributions.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./actor-chart.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./actor-discovery.js?v=1.0.0-9618594572be"></script>
+<link rel="stylesheet" href="./actor-discovery.css?v=20261204-contributions">
+<script defer src="./home-cover.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./search-suggest.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./policy-network.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./app.js?v=1.0.0-9618594572be"></script>
+  <script defer src="./xiaoce-welcome.js?v=1.0.0-9618594572be"></script>
+
+<link rel="stylesheet" href="requirements.css?v=20261206-content">
+<link rel="stylesheet" href="./ui-refinement.css?v=20261206-footer">
+<script defer src="./ui-refinement.js?v=20261109-r4"></script>
+  <link rel="stylesheet" href="./home-discovery.css?v=20261206-policy-captions">
+  <link rel="stylesheet" href="./eu-data-atlas.css?v=20261206-card-strip">
+  <link rel="stylesheet" href="./ui-polish.css?v=20261205-2">
+</head>
+<body id="app-body" class="landing-page sidebar-collapsed">
+  <a id="skip-to-main" class="skip-link" href="#main">跳到主要内容</a>
+  <header class="landing-header" id="landing-header">
+    <a href="#/home/all" class="landing-brand" aria-label="循策首页"><span class="brand-lockup"><img class="home-wordmark" src="./circulex-brand-eu.png?v=20261205" width="840" height="220" alt="循策 CircuLex · 欧盟篇"></span></a>
+    <span class="daily-launch"><button type="button" id="daily-entry" class="text-button" aria-controls="research-workspace">工作区</button></span>
+  </header>
+  <div id="header-tools"><form id="global-search-form" role="search" aria-label="全库搜索">
+      <input id="global-search" type="search" aria-label="全库搜索词" placeholder="全库搜索" maxlength="200" autocomplete="off" enterkeyhint="search" required>
+      <button type="submit" aria-label="搜索全库" title="搜索全库"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg></button>
+    </form>
+    <span id="home-book-slot"><button type="button" id="research-book" data-open-workspace="true" aria-label="工作台" aria-pressed="false" aria-controls="research-workspace">
+    <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g class="book-closed">
+        <path d="M16 9 47 6q3 0 3 3l3 40q0 3-3 4l-32 4q-5 0-5-5L11 16q0-6 5-7Z" fill="#28574e" stroke="#234b43" stroke-width="2"/>
+        <path d="m16 47 34-4 .7 7-32 4q-4 .4-4-3.3 0-2.5 1.3-3.7Z" fill="#f4e9ce" stroke="#375b4e" stroke-width="1.5"/>
+        <path d="m19 50 27-3" stroke="#b8aa8d" stroke-width="1.4"/>
+        <g class="book-cover">
+          <path d="m15 10 31-4q2-.3 2.3 2l2.8 34q.2 2-2 2.4l-31 4q-3 .3-4.6 2L11 16q-.3-4.8 4-6Z" fill="#357063" stroke="#234b43" stroke-width="2"/>
+          <path d="m17 11 2.6 34" stroke="#80a898" stroke-width="1.5"/>
+          <path d="m36 8 6-.8.9 12-3.3-2-2.7 2.7Z" fill="#dcac6e"/>
+          <path d="m24 30 18-2.2m-17.8 7 12-1.5" stroke="#dbe8cf" stroke-width="2"/>
+        </g>
+      </g>
+      <g class="book-open">
+        <path d="M5 16q13-6 26 1 12-9 27-7l2 39q-15-1-27 8Q19 50 6 52Z" fill="#28574e" stroke="#234b43" stroke-width="2"/>
+        <path d="m8 15 2 33q11-2 22 4l-.8-33Q19 12 8 15Z" fill="#f2e8cb" stroke="#28574e" stroke-width="1.6"/>
+        <path d="M31 19q12-8 23-7l2 33q-13 1-24 7Z" fill="#faf5e4" stroke="#28574e" stroke-width="1.6"/>
+        <path d="M9 13q11-5 21 3l1 33q-9-7-20-5Z" fill="#fcf6e5" stroke="#375b4e" stroke-width="1.6"/>
+        <g class="book-leaf"><path d="M30 16q11-9 22-8l2 33q-12 1-23 8Z" fill="#fffaeb" stroke="#375b4e" stroke-width="1.6"/>
+        <path d="m44 10 1 11 2.5-3 2.5 1.5-.7-11Z" fill="#c99253" stroke="none"/>
+        <g stroke="#315349" stroke-width="2.6"><path d="m36.5 30 .15 1"/><path d="m46 27.5 .15 1"/></g>
+        <path d="M39 33q2 2.4 4.5-1.2" stroke="#315349" stroke-width="1.5"/></g>
+        <path d="m15 22 9 2m-8.5 3 7 1.5m-6.8 3.4 5.2 1" stroke="#a9aa94" stroke-width="1.6"/>
+      </g>
+    </svg><span class="book-tip" aria-hidden="true">工作台</span>
+  </button></span></div>
+  <section id="research-workspace" aria-label="工作台" hidden></section>
+  <div class="app-shell">
+    <header class="topbar"><div class="breadcrumb"><div class="directory-control"><button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="site-sidebar" aria-expanded="false" aria-label="政策脉络">
+      <span data-icon="globe"></span><span class="directory-tip" aria-hidden="true">政策脉络</span>
+    </button><aside id="site-sidebar" aria-label="政策脉络" hidden>
+        <div class="policy-network-bar"><h2>政策脉络</h2><div role="group" aria-label="图谱视图">
+          <button type="button" data-network-action="out" aria-label="缩小图谱">−</button>
+          <button type="button" data-network-action="in" aria-label="放大图谱">＋</button>
+          <button type="button" data-network-action="reset" aria-label="复位图谱" title="复位图谱">复位</button>
+        </div></div>
+        <svg id="policy-network" role="group" aria-label="欧盟循环经济政策脉络图"></svg>
+        <div id="network-selection" aria-live="polite" aria-atomic="true"></div>
+        <div id="network-neighbors" aria-live="polite" aria-atomic="true"></div>
+      </aside></div><span>欧洲联盟</span><span class="slash">/</span><span>循环经济</span><span class="slash">/</span><strong id="breadcrumb-policy">PPWR</strong></div><div class="top-actions"><button class="text-button" id="workspace-return-link" hidden>返回草稿</button><span class="reading-slot" aria-hidden="true"></span><button id="header-saved" hidden class="text-button reading-nav" data-open-saved="true">已收藏 <span data-favorites-count>0</span></button></div></header>
+    <main id="main" tabindex="-1">
+      <section id="home-key-visual" aria-label="循策介绍" hidden>
+        <div class="cover-window" aria-roledescription="轮播">
+          <div class="cover-track">
+            <article class="cover-slide cover-vision" aria-label="循策愿景">
+              <div class="cover-copy"><p class="cover-kicker" lang="en">CircuLex Vision</p><h2>研究的起点，<br><em>可以更平等。</em></h2><p>从循环经济议题出发，找到对应的欧盟条文和原始出处。</p></div>
+              <div class="cover-art" aria-hidden="true"><svg viewBox="1120 102 960 500" preserveAspectRatio="xMidYMid meet"><image href="./cover-vision.png" width="2172" height="724"/></svg></div>
+            </article>
+            <article class="cover-slide" aria-label="研究流程" aria-hidden="true" inert>
+              <div class="cover-copy"><p class="cover-kicker">研究流程</p>
+                <h2 lang="en">Seek. Sort.<br><em>Study.</em></h2>
+                <p>查找条文，整理证据，引用原文写简报。</p>
+              </div><div class="cover-art" aria-hidden="true"><img src="./cover-workflow.svg" alt="" width="480" height="250"></div>
+            </article>
+          </div>
+          <div class="cover-controls" role="group" aria-label="切换主视觉">
+            <button type="button" data-cover-page="0" aria-label="显示循策愿景" aria-pressed="true"></button>
+            <button type="button" data-cover-page="1" aria-label="显示研究流程" aria-pressed="false"></button>
+            <button type="button" data-cover-play aria-label="暂停轮播"><span aria-hidden="true">Ⅱ</span></button>
+          </div>
+        </div>
+        <dl class="cover-counts" aria-label="政策库收录量">
+          <div><dt>收录政策</dt><dd><strong id="cover-policies"></strong> 项</dd></div>
+          <div title="统计已收录的 Article，同一法规的不同版本按条号去重。附件、序言另行检索。"><dt>可检索条款</dt><dd><strong id="cover-provisions"></strong> 条</dd></div>
+        </dl>
+      </section>
+      <section id="home-view" aria-labelledby="home-title"></section>
+      <section id="actor-global-view" aria-label="参与机构查询" hidden></section>
+      <div id="policy-workspace" hidden>
+      <button class="back-link" data-home="true">返回列表</button>
+      <section class="policy-header" aria-labelledby="policy-title"><div class="policy-heading-row"><div><div class="title-line"><h1 id="policy-title">包装与包装废弃物法规</h1><span id="policy-code" class="code-pill">PPWR</span><span id="policy-description" class="policy-description"></span></div></div><div class="snapshot"><span id="policy-date-label">生效日期</span><strong id="checked-date">—</strong></div></div><div class="policy-meta"><span id="policy-status" class="status-pill"></span><span id="policy-reference" class="reference"></span><a id="official-link" target="_blank" rel="noopener noreferrer">查看官方资料 <span aria-hidden="true">↗</span></a></div></section>
+      <div class="workspace-nav"><nav id="view-nav" aria-label="查看政策信息"><button data-view="overview">概览</button><button data-view="articles">查条文</button><button data-view="process">立法进度</button><button data-view="map">参与机构</button></nav><button class="text-button" id="export-open"><span data-icon="download"></span><span>导出资料</span></button><span id="record-count" class="record-count"></span></div>
+      <section id="overview-view" hidden aria-label="政策概览"></section>
+      <section id="articles-view" hidden aria-label="查条文"></section>
+      <section id="files-view" hidden aria-label="官方文件"></section>
+      <section id="map-view" aria-label="参与机构"><div class="map-intro org-intro"><h2>组织图</h2><span id="org-policy-label"></span></div>
+        <div id="actor-discovery-root"></div>
+        <p id="map-note" class="footnote"></p>
+      </section>
+      <section id="process-view" hidden aria-label="决策流程视图"></section>
+      <section id="evidence-view" hidden aria-label="资料来源视图"></section>
+      </div>
+
+    </main>
+  </div>
+
+  <footer id="site-footer" aria-label="资料说明"><div class="footer-main"><span><strong>CircuLex 循策</strong> · 欧盟篇</span></div><p class="footer-disclaimer">政策资料来自公开渠道，版权依原文声明，中文机译仅供参考。</p>
+    <p id="footer-resources" class="footer-disclaimer">请点击获取<a href="#modal" data-footer-dialog="guide" aria-haspopup="dialog" aria-controls="modal">使用帮助</a>与<a href="#modal" data-footer-dialog="sources" aria-haspopup="dialog" aria-controls="modal">来源说明</a>。</p>
+  </footer>
+  <div id="workspace-save-warning" class="workspace-save-warning" role="alert" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="modal-top"><span class="dialog-brand">CircuLex 循策</span><button id="modal-close" class="icon-button" aria-label="关闭对话框">×</button></div><div id="modal-content"></div></dialog>
+  <dialog id="local-pdf-reader" aria-labelledby="local-pdf-title"><header><h2 id="local-pdf-title">查看 PDF</h2><a download hidden>下载 PDF</a><button type="button" aria-label="关闭 PDF">关闭</button></header><p role="status"></p><nav aria-label="PDF 页码" hidden><button type="button" data-pdf-step="-1">上一页</button><output></output><button type="button" data-pdf-step="1">下一页</button></nav><canvas aria-label="PDF 页面" hidden></canvas></dialog>
+  <dialog id="ws-preview" aria-labelledby="ep-heading"></dialog>
+  <button id="capture-launch" type="button" data-quick-record aria-label="随手记" aria-controls="capture-evidence" aria-expanded="false" aria-describedby="capture-assistant-tip" aria-description="方向键移动，Home 恢复右下角" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Home">
+    <span id="capture-figure" data-pose="idle"><span id="capture-assistant-tip" role="tooltip">研究助手</span><span class="capture-portrait" aria-hidden="true">
+      <img class="pose-idle" src="./xiaoce-idle.png" width="56" height="56" alt="">
+      <img class="pose-writing" src="./xiaoce-writing.png" width="56" height="56" alt="">
+      <img class="pose-saved" src="./xiaoce-saved.png" width="56" height="56" alt="">
+      <img class="pose-found" src="./xiaoce-found.png" width="56" height="56" alt="">
+    </span><span id="capture-status" class="capture-feedback" role="status" aria-live="polite" aria-atomic="true" hidden></span></span>
+  </button>
+  <section id="xiaoce-welcome" role="dialog" aria-labelledby="xiaoce-welcome-title" aria-describedby="xiaoce-welcome-copy" hidden>
+    <div class="welcome-paper">
+      <button type="button" data-welcome-close aria-label="关闭首次引导">×</button>
+      <h2 id="xiaoce-welcome-title">Hi，终于见面啦！</h2>
+      <div id="xiaoce-welcome-copy">
+        <p>我是小策，你的研究小助手。</p>
+        <p>想找欧盟政策或条款？直接在搜索框提问。</p>
+        <p>看到值得保留的数据、观点或资料，点我随手收录，之后在「我的研究」中随时找回。</p>
+      </div>
+      <button class="button primary" type="button" data-welcome-start>开始探索吧！</button>
+    </div>
+  </section>
+  <section id="capture-evidence" hidden aria-labelledby="capture-heading"><form id="capture-evidence-form">
+    <header id="capture-handle" tabindex="0" title="拖动或按方向键移动，Home 复位"><span id="capture-portrait-slot"></span><h2 id="capture-heading">随手记</h2><button type="button" data-cap-min aria-label="收起">−</button><button type="button" data-cap-hide aria-label="关闭">×</button></header><small id="capture-origin"></small>
+    <div class="capture-tabs" aria-label="记录类型"><button type="button" data-cap-type="note">灵感</button><button type="button" data-cap-type="data">数据</button></div><div id="capture-observation" hidden></div><label for="capture-body">内容或发现</label><textarea id="capture-body" maxlength="10000" rows="4" required></textarea>
+    <label for="capture-url">来源链接（可选）</label><input id="capture-url" type="url" maxlength="2400">
+    <div class="capture-attachment"><button type="button" data-cap-pdf title="PDF，最大 20 MB">上传 PDF</button><input id="capture-pdf" type="file" accept=".pdf,application/pdf" hidden><span id="capture-file-label" aria-live="polite"></span><button type="button" data-cap-remove-file aria-label="移除所选 PDF" hidden>×</button></div>
+    <div id="capture-eu" hidden></div>
+    <div class="capture-mode"><label><input type="radio" name="capture-kind" value="personal_insight" checked>我的想法</label><label><input type="radio" name="capture-kind" value="quotation">原文摘录</label></div><details class="capture-options"><summary>更多</summary><label>备注（可选）<textarea id="capture-note" maxlength="10000" rows="2"></textarea></label><label><input id="capture-auto" type="checkbox">保存后收起</label><button type="button" data-cap-clear>清空草稿</button></details><div class="capture-actions"><span id="capture-error" role="alert"></span><button type="submit" class="button dark">保存</button></div>
+  </form></section>
+  <noscript><div class="noscript">请启用浏览器 JavaScript，才能搜索和操作图谱。官方来源也可在 data.js 与 research-data.js 中查看。</div></noscript>
+</body>
+</html>
